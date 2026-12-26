@@ -32,9 +32,8 @@ Consolidated statements only. Figures in Rs crore.
   for the year includes a one-time gain from the Hotels demerger.
 - FY2024 balance-sheet ratios are not shown: the March 2024 balance
   sheet includes the demerged Hotels business.
-- EBIT and EBITDA exclude other income from operations only where stated
-  in the workbook.
-
+- Operating EBITDA = Revenue from operations - (Total expenses - Finance costs - Depreciation). It excludes other income and the share of associates.
+- EBIT = Profit before exceptional items, associates and tax + Finance costs. It includes other income. Excise-adjusted margins use revenue less excise duty.
 ## Files
 - ITC_Financial_Ratio_Analysis.xlsx
 - dashboard.png
